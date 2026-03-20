@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: home-maintenance-mcp
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: APPS_SCRIPT_URL
+        sync: false
+      - key: SECRET_TOKEN
+        sync: false
+    healthCheckPath: /health
